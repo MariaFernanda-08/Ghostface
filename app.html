@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/jogo.js"></script>
+    <title>Mata Mosquito</title>
+</head>
+<body onresize="ajusteTamanho();">
+
+    <div class="painel">
+        <div class="vidas">
+            <img id="v1" src="./img/coracao_cheio.png">
+            <img id="v2" src="./img/coracao_cheio.png">
+            <img id="v3" src="./img/coracao_cheio.png">
+        </div>
+        <div class="cronometro">
+            Tempo Restante: <span id="cronometro"></span>
+        </div>
+    </div>
+
+    <div>
+        <audio preload="metadata" autoplay loop>
+            <source src="./img/tema.mp3" type="audio/mp3">
+        </audio>
+    </div>
+
+    <div class="topo">
+        <div id="painel2">
+            <div class="cronometro">
+                Ghostafaces mortos: <span id="pontos"></span>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        document.getElementById('cronometro').innerHTML = tempo;
+        setInterval(function(){
+            positionRandom();
+        },criaMosquitoTempo);
+
+        document.getElementById('pontos').innerHTML = pontos; 
+    </script>
+
+</body>
+</html>

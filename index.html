@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Menu</title>
+
+    <script>
+        function iniciarJogo(){
+            var nivel = document.getElementById('nivel').value
+
+            if(nivel === ''){ //alerta caso não selecionou o nível
+                alert('Selecione um nível para iniciar o jogo')
+                return false
+            }
+
+            localStorage.setItem('nivelJogo',nivel) //salva o nivel no LocalStorage
+            window.location.href = "app.html"
+        }
+    </script>
+
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div>
+                <img id="titulo" src="./img/titulo.png">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <div class="d-flex justify-content-center">
+                    <form id="escolhas">
+                        <select class="form-control" id="nivel">
+                            <option value="">Escolha uma dificuldade</option>
+                            <option value="normal">Normal</option>
+                            <option value="dificil">Dificil</option>
+                            <option value="impossivel">Chuck Norris</option>
+                        </select>
+                    </form>
+                </div> 
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <div class="d-flex justify-content-center">
+                <button type="button" class="btn btn btn-danger btn-lg botao" onclick= "iniciarJogo()">Capture-o</button>
+                </div>
+            </div>
+        </div>
+        <div>
+            <audio preload="metadata" autoplay loop>
+                <source src="./img/inicio.mp3" type="audio/mp3">
+            </audio>
+        </div>
+    </div>
+</body>
+</html>

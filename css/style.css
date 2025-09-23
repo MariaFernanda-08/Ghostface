@@ -1,0 +1,123 @@
+html{
+    cursor: url(../img/alvo.png) 30 30, auto;
+}
+
+body{
+    background-image: url('../img/Ghostface.jpg');
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.mosquito1{
+    width: 70px;
+    height: 70px;
+}
+
+.mosquito2{
+    width: 80px;
+    height: 80px;   
+}
+
+.mosquito3{
+    width: 100px;
+    height: 100px;   
+}
+
+.ladoA{
+    transform: scaleX(1);
+}
+
+.ladoB{
+    transform: scaleX(-1);
+}
+
+.painel{
+    position: absolute;
+    width: 190px;
+    padding: 10px;
+    left: 0;
+    bottom: 0px;
+    border-top: solid #fff;
+    background-color: #fff;
+    opacity: 0.7;
+}
+
+.vidas{
+    float: left;
+}
+
+.cronometro{
+    float: left;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.centro{
+    position: absolute;
+    top: 10%;
+    left: 37%;
+}
+
+.botao{
+    position: absolute;
+    top: 68%;
+    left: 45%; 
+}
+
+#reiniciar{
+    position: absolute;
+    top: 80%;
+    left: 47%;  
+}
+
+#perda{
+    position: absolute;
+    top: 74%;
+    left: 47%;  
+}
+
+#escolhas{
+    position: absolute;
+    top: 63%;
+    left: 43%;
+}
+
+#vencedor{
+    position: absolute;
+    top: 10%;
+    left: 18%;
+    width: 1200px;
+}
+
+#gameOver{
+    position: absolute;
+    top: 7%;
+    left: 14%;
+    width: 1300px;
+}
+
+#titulo{
+    top: 6%;
+    right: 20%;
+    position: absolute;
+    width: 1200px;
+    opacity: 90%;
+}
+
+#painel2{
+    position: absolute;
+    width: 200px;
+    padding: 10px;
+    left: 0;
+    bottom: 0;
+    border-top: solid #fff;
+    background-color: #fff;
+    opacity: 0.7;
+    left: 88.5%;
+}
+
+.topo{
+    top: 4.5%;
+    right: 11.5%;
+    position: absolute;
+}
