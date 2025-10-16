@@ -3,57 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/estilo.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <title>Menu</title>
-
-    <script>
-        function iniciarJogo(){
-            var nivel = document.getElementById('nivel').value
-
-            if(nivel === ''){ //alerta caso não selecionou o nível
-                alert('Selecione um nível para iniciar o jogo')
-                return false
-            }
-
-            localStorage.setItem('nivelJogo',nivel) //salva o nivel no LocalStorage
-            window.location.href = "app.html"
-        }
-    </script>
-
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href='https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
+    <title>Tela Inicial</title>
 </head>
 <body>
-    <div class="container">
-        <div class="row">
-            <div>
-                <img id="titulo" src="./img/titulo.png">
+    <div class="wrapper">
+        <form action="">
+            <h1 class="col">Login</h1>
+            <div class="input-box">
+                <input type="text" placeholder="Nickname" required minlength="2" maxlength="15">
             </div>
-        </div>
+        </form>
+    
         <div class="row">
-            <div class="col">
+            <div class="col">  
                 <div class="d-flex justify-content-center">
-                    <form id="escolhas">
-                        <select class="form-control" id="nivel">
-                            <option value="">Escolha uma dificuldade</option>
-                            <option value="normal">Normal</option>
-                            <option value="dificil">Dificil</option>
-                            <option value="impossivel">Chuck Norris</option>
-                        </select>
-                    </form>
-                </div> 
-            </div>
-        </div>
-        <div class="row">
-            <div class="col">
-                <div class="d-flex justify-content-center">
-                <button type="button" class="btn btn btn-danger btn-lg botao" onclick= "iniciarJogo()">Capture-o</button>
+                    <button type="button" class="btn btn btn-danger btn-lg" onclick="window.location.href = 'inicio.html'">Começar <i class='bxr  bxs-ghost'  style='color:#ffffff'></button></i>
                 </div>
             </div>
-        </div>
-        <div>
-            <audio preload="metadata" autoplay loop>
-                <source src="./img/inicio.mp3" type="audio/mp3">
-            </audio>
         </div>
     </div>
 </body>

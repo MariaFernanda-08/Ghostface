@@ -1,5 +1,8 @@
 // alert("Bem Vindo!");
 
+const tiro = new Audio("./music/tiro.m4a");
+const coleta = new Audio("./music.ganhouVida.wav");
+
 var altura = 0;
 var largura = 0; 
 var vidas = 1;
@@ -7,7 +10,8 @@ var tempo = 15;
 var criaMosquitoTempo = 1500;
 var pontos = 0;
 
-var nivel =  localStorage.getItem("nivelJogo"); //recupera o valor e salva em uma variavel
+var nivel = localStorage.getItem("nivelJogo"); //recupera o valor e salva em uma variavel
+// var vida = localStorage.getItem("VidasJogo");
 
 if(nivel == 'normal'){ // nivel de dificuldade
     criaMosquitoTempo = 1500;
@@ -52,13 +56,35 @@ function positionRandom(){
     mosquito.id = 'mosquito';
     document.body.appendChild(mosquito);
 
+    /* var coracao = document.createElement('img');
+    coracao.src = 'img/heart.png';
+    coracao.className = ladoAleatorio();
+    coracao.style.left = positionX + 'px';
+    coracao.style.top = positionY + 'px';
+    coracao.style.position = 'absolute';
+    coracao.id = 'vidas';
+    document.body.appendChild(coracao); */
+
     //matar mosquito
     mosquito.onclick = function(){
         // alert('morreu');
         pontos += 1;
         document.getElementById('pontos').innerHTML = pontos;
+        tiro.play();
         this.remove();
-    }
+        /* coracao.onclick = function(){
+            vidas += 1;
+            coleta.play();
+            document.getElementById('vidas').innerHTML = vidas;
+            this.remove();
+        }  
+        
+        setTimeout(function(){
+            if(document.body.contains(coracao)){
+                coracao.remove();
+            }
+        },4000); */
+    } 
 }
 
 function tamanhoAleatorio(){
